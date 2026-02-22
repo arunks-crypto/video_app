@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class Video App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Intro Ad Screen -->
+  <div id="adScreen">
+    <h1>Welcome to Class Video App</h1>
+    <p>Loading your classes...</p>
+    <button id="skipBtn">Skip</button>
+  </div>
+
+  <!-- Main App -->
+  <div id="app" class="hidden">
+    <h2>📚 Video Classes</h2>
+
+    <div class="video-list">
+      <button onclick="playVideo('1xhQ9qns_leHz9mdmkh_Z1k9U36oTiRVI')">Class 1 – Introduction</button>
+      <button onclick="playVideo('1SMAI4IcRnMtIPyNL9KZdqcl-lyOP4v7K')">Class 2 – Topic Explained</button>
+    </div>
+
+    <div class="player">
+      <iframe id="videoPlayer"
+        src=""
+        allow="autoplay"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

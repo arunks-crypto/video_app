@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Ad Screen */
+#adScreen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  animation: fadeIn 1s ease-in;
+}
+
+#adScreen button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Main App */
+#app {
+  padding: 20px;
+}
+
+.video-list button {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 80%;
+  max-width: 400px;
+  cursor: pointer;
+}
+
+.player iframe {
+  width: 90%;
+  max-width: 800px;
+  height: 450px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
